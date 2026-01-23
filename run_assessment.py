@@ -1,3 +1,4 @@
+import sys
 import pandas as pd
 from checks.missingness import analyze_missingness
 from checks.outliers import analyze_outliers
@@ -5,8 +6,14 @@ from checks.leakage import detect_leakage
 from scoring.trust_score import calculate_trust_score
 
 def main():
-    df = pd.read_csv("data/sample_data.csv")
-    target_column = "loan_approved"
+    if len(sys.argv) < 3:
+        print("Usage: python run_assessment.py <csv_path> <target_column>")
+        sys.exit(1)
+
+    csv_path = sys.argv[1]
+    target_column = sys.argv[2]
+
+    df = pd.read_csv(csv_path)
 
     missing_report = analyze_missingness(df)
     outlier_report = analyze_outliers(df)
