@@ -1,19 +1,13 @@
-ABSOLUTELY — here is the **entire README.md** in ONE clean block.
-Just **copy everything below** and paste it directly into your `README.md` file 👇
+# Data Trust Scoring Engine
 
----
-
-```markdown
-# 🧪 Data Trust Scoring Engine
-
-## 🔍 Problem
+## Problem
 Data scientists often spend significant time building models on unreliable datasets, leading to misleading accuracy, data leakage, and production failures.
 
 There is no simple way to quantify **how trustworthy a dataset is before modeling**.
 
 ---
 
-## 💡 Solution
+## Solution
 This project implements an automated **Data Trust Scoring Engine** that evaluates the reliability of a dataset by running structured data quality and risk checks, producing:
 
 - A **Trust Score (0–100)**
@@ -22,7 +16,7 @@ This project implements an automated **Data Trust Scoring Engine** that evaluate
 
 ---
 
-## 🧠 What This Engine Evaluates
+## What This Engine Evaluates
 - **Missingness patterns** (not just percentage, but structure)
 - **Outlier prevalence** using robust IQR-based detection
 - **Feature leakage risk** via correlation analysis with the target
@@ -31,7 +25,7 @@ This project implements an automated **Data Trust Scoring Engine** that evaluate
 
 ---
 
-## 📊 Example Output
+## Example Output
 
 ```
 
@@ -53,14 +47,14 @@ This indicates the dataset contains potential feature leakage and should be used
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
-### 1️⃣ Install dependencies
+### 1️ Install dependencies
 ```bash
 pip install -r requirements.txt
 ````
 
-### 2️⃣ Run assessment
+### 2️ Run assessment
 
 ```bash
 python run_assessment.py data/sample_data.csv loan_approved
@@ -68,7 +62,7 @@ python run_assessment.py data/sample_data.csv loan_approved
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 data-trust-engine/
@@ -90,7 +84,7 @@ data-trust-engine/
 
 ---
 
-## 🎯 Why This Project Matters
+## Why This Project Matters
 
 Poor data quality is one of the leading causes of ML system failure.
 This project demonstrates how to:
@@ -101,7 +95,7 @@ This project demonstrates how to:
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * JSON report export
 * Web UI (Streamlit)
@@ -110,9 +104,7 @@ This project demonstrates how to:
 
 ---
 
-## 👤 Author
+## Author
 
 Mitaali Patel
-Master’s in Data Science, UMBC
-
-````
+MPS Data Science, UMBC
