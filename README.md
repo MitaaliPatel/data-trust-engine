@@ -39,7 +39,7 @@ This indicates the dataset contains potential feature leakage and should be used
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 - Python
 - pandas, numpy
 - scikit-learn
